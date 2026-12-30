@@ -1,8 +1,12 @@
-## Units of Measurement Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Units of Measurement Ontology · Independent study guide
 
 [Explore Units of Measurement Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#uo-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/uo/) · [Publisher resource](https://obofoundry.org/ontology/uo.html)
 
 2026-10-12 · UO developers. Release OWL. [Publisher download](https://raw.githubusercontent.com/bio-ontology-research-group/unit-ontology/5da8f423c8817986201f27bc26f7f66b2623de40/uo.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Units of Measurement Ontology (UO) architecture: domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/unit-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/unit-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Units of Measurement Ontology, 32 of its best-connected classes"></a></p>
 
